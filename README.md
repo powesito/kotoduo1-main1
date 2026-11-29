@@ -15,6 +15,12 @@ Corrección de errores de navegación y presentación.
 
 joel hualla estuvo a cargo del backend y la base de datos
 
+Desarrollo del backend utilizando Python y Django. Creación y configuración de la API REST. Conexión entre el sistema y la base de datos MySQL. Creación y administración de modelos y tablas. Implementación de operaciones para registrar, consultar, modificar y eliminar información. Apoyo en la autenticación y gestión de usuario
+
+se ejecuto correctamente la aplicacion funcionando por nosotros
+
+React (Vite) + Django REST Framework + MySQL 8 (SQLite en desarrollo). Basado en el Informe 2.
+
 
 
 **Backend**
