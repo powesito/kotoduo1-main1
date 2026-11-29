@@ -13,6 +13,10 @@ Integración del frontend con la API de Django.
 Validación visual y funcional de las interfaces.
 Corrección de errores de navegación y presentación.
 
+joel hualla estuvo a cargo del backend y la base de datos
+
+
+
 **Backend**
 
     cd backend
