@@ -4,6 +4,10 @@ React (Vite) + Django REST Framework + MySQL 8 (SQLite en desarrollo). Basado en
 
 ## Desarrollo
 
+martin boudon estuvo a cargo con el front
+
+
+
 **Backend**
 
     cd backend
